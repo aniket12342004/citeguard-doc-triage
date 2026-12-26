@@ -1,5 +1,7 @@
 # CiteGuard - Cited Document & Log Triage Assistant
 
+**Live demo:** https://citeguard-doc-triage-tzw4q7st2tmdysjeludiam.streamlit.app/
+
 Upload a technical PDF or log file, ask questions, and get answers grounded in the document with exact page/line citations. If retrieval confidence is low, the assistant abstains with an out-of-scope response instead of guessing.
 
 ## Run
