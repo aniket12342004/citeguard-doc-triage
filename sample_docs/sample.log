@@ -1,0 +1,10 @@
+2026-12-26T09:00:01Z INFO gateway started port=8080
+2026-12-26T09:01:14Z INFO auth login success user=aniket
+2026-12-26T09:02:40Z WARN db pool usage=82% active=41 idle=9
+2026-12-26T09:03:05Z ERROR E_CONN_RESET upstream=billing-service closed connection
+2026-12-26T09:03:06Z INFO retry scheduled service=billing-service attempt=1 backoff=2s
+2026-12-26T09:04:22Z ERROR E_TIMEOUT service=notification-service timeout_ms=5000
+2026-12-26T09:05:10Z INFO deployment health check passed version=1.4.2
+2026-12-26T09:06:31Z WARN queue depth=1240 service=notification-service
+2026-12-26T09:07:02Z INFO backup completed database=postgres duration=184s
+2026-12-26T09:08:45Z ERROR E_AUTH_FAILED user=unknown reason=expired_token
